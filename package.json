@@ -34,8 +34,8 @@
     "test:watch": "TZ=UTC node --test 'lib/**/*.test.js'"
   },
   "devDependencies": {
-    "@pob/eslint-config": "69.0.0",
-    "@pob/root": "30.1.0",
+    "@pob/eslint-config": "69.1.0",
+    "@pob/root": "30.2.0",
     "eslint": "10.17.0"
   },
   "commitlint": {
