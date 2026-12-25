@@ -1,6 +1,6 @@
 {
   "name": "rollup-config-external-dependencies",
-  "version": "3.0.1",
+  "version": "4.0.0",
   "description": "rollup config external dependencies",
   "keywords": [],
   "homepage": "https://github.com/christophehurpeau/rollup-config-external-dependencies",
