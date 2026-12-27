@@ -22,6 +22,8 @@
     "./package.json": "./package.json"
   },
   "scripts": {
+    "dedupe:check": "pnpm-dedupe --check",
+    "dedupe:fix": "pnpm install && pnpm-dedupe",
     "format": "oxfmt",
     "format:check": "oxfmt --check .",
     "lint": "pnpm run format && pnpm run lint:oxlint && pnpm run lint:eslint",
@@ -34,9 +36,11 @@
     "test:watch": "TZ=UTC node --test 'lib/**/*.test.js'"
   },
   "devDependencies": {
-    "@pob/eslint-config": "69.1.0",
-    "@pob/root": "30.2.0",
-    "eslint": "10.17.0"
+    "@pob/eslint-config": "69.2.0",
+    "@pob/root": "31.1.0",
+    "@reviewtools/cli": "0.2.1",
+    "eslint": "10.17.0",
+    "pnpm-dedup": "3.1.1"
   },
   "commitlint": {
     "extends": [
