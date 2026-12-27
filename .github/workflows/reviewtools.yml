@@ -37,7 +37,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Report the dependencies
-        run: pnpm exec reviewtools dependencies --project rollup-config-external-dependencies
+        run: pnpm exec reviewtools dependencies --project rollup-config-external-dependencies --audit
 
       - name: Generate Test Coverage
         run: pnpm run test:coverage:generate
