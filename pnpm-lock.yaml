@@ -15,8 +15,8 @@ importers:
         specifier: 31.1.0
         version: 31.1.0
       '@reviewtools/cli':
-        specifier: 0.2.1
-        version: 0.2.1(typescript@6.0.3)
+        specifier: 0.3.0
+        version: 0.3.0(typescript@6.0.3)
       eslint:
         specifier: 10.17.0
         version: 10.17.0
@@ -450,8 +450,8 @@ packages:
     engines: {node: ^24.24.0 || >=26.15.0}
     hasBin: true
 
-  '@reviewtools/cli@0.2.1':
-    resolution: {integrity: sha512-kRKjYrVcOsKYiFmKQ56jd+WfLqGfJJd8LQKgXzp272itHRTPSZtdx4ylF2wdkVkOPD0R9BuxxJscwcuzY82nBw==}
+  '@reviewtools/cli@0.3.0':
+    resolution: {integrity: sha512-DbtQYlIGoio94RWM3jWDbmcx8qamd1TkGCirvLpWEcnXRud3xgZH9Gq3OkIE0ZRXuf8zXroGb0pgcADIjW0BYQ==}
     engines: {node: '>=24.6.0'}
     hasBin: true
     peerDependencies:
@@ -460,8 +460,8 @@ packages:
       typescript:
         optional: true
 
-  '@reviewtools/shared@0.2.0':
-    resolution: {integrity: sha512-tRrH7Il0CmUeNimOozEY0yXSOohyGmbCChIbKEq6LpLdd2hBWx0zMxM39QaPXBOorbe30GrnXf3Mtq44w0M1eg==}
+  '@reviewtools/shared@0.3.0':
+    resolution: {integrity: sha512-+NuL4Ay+F7NqSZzthYtexm3xXkQ+nY4WdZCzT37SuskXwmtoy46o369kf8IEX9gP18vy5fC/T9r35NP4DzQw3g==}
     engines: {node: '>=24.6.0'}
 
   '@simple-libs/stream-utils@2.0.1':
@@ -1631,14 +1631,14 @@ snapshots:
       nightingale: 19.0.0
       semver: 7.8.6
 
-  '@reviewtools/cli@0.2.1(typescript@6.0.3)':
+  '@reviewtools/cli@0.3.0(typescript@6.0.3)':
     dependencies:
-      '@reviewtools/shared': 0.2.0
+      '@reviewtools/shared': 0.3.0
       playwright: 1.66.1
     optionalDependencies:
       typescript: 6.0.3
 
-  '@reviewtools/shared@0.2.0': {}
+  '@reviewtools/shared@0.3.0': {}
 
   '@simple-libs/stream-utils@2.0.1': {}
 
